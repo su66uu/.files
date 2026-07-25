@@ -8,7 +8,6 @@ return {
         go = { 'golangcilint' },
         markdown = { 'markdownlint-cli2' },
         yaml = { 'yamllint' },
-        json = { 'jsonlint' },
         swift = { 'swiftlint' },
       }
 
