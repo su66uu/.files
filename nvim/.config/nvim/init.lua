@@ -897,6 +897,7 @@ require('lazy').setup({
         'ruby',
         'rust',
         'typescript',
+        'tsx',
         'vim',
         'vimdoc',
         'elixir',
