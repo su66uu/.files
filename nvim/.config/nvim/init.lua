@@ -872,6 +872,18 @@ require('lazy').setup({
         return '%2l:%-2v'
       end
 
+      local original_section_git = statusline.section_git
+      ---@diagnostic disable-next-line: duplicate-set-field
+      statusline.section_git = function(args)
+        local git = original_section_git(args)
+        if git == '' then
+          return ''
+        end
+
+        local worktree = vim.fs.basename(vim.fn.getcwd())
+        return string.format('%s  WT:%s', git, worktree)
+      end
+
       -- ... and there is more!
       --  Check out: https://github.com/echasnovski/mini.nvim
     end,
