@@ -916,6 +916,7 @@ require('lazy').setup({
         'vimdoc',
         'elixir',
         'eex',
+        'heex',
       }
 
       treesitter.setup()
